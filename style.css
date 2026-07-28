@@ -1,0 +1,214 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Sayfa Alanı */
+.app-layout {
+    width: 100%;
+    max-width: 620px;
+}
+
+.main-content {
+    width: 100%;
+}
+
+/* Ekran Ortasındaki Koyu Gri Bento Kartı */
+.bento-card {
+    background: #161618;
+    border: 1px solid #262629;
+    border-radius: 20px;
+    padding: 36px 32px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Gizleme Sınıfı (Patlamayı Önleyen En Önemli Kısım) */
+.hidden {
+    display: none !important;
+}
+
+/* Header & Logo */
+.brand-header h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+}
+
+.brand-header span {
+    color: #e50914;
+}
+
+/* Badge & Başlıklar */
+.badge {
+    background: #e50914;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.top-banner h1 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin: 14px 0;
+    line-height: 1.3;
+}
+
+.hero-desc {
+    color: #a3a3a3;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+/* Butonlar */
+.btn {
+    border: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+.btn-primary {
+    background: #e50914;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background: #f40612;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #262629;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.btn-secondary:hover {
+    background: #333338;
+}
+
+/* Quiz Alanı */
+.card-header {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.step-tag {
+    color: #888;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: #262629;
+    border-radius: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #e50914;
+    width: 16.6%;
+    transition: width 0.3s ease;
+}
+
+.question-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    line-height: 1.4;
+}
+
+/* Seçenek Listesi (Siyah Şık Şerit Butonlar) */
+.options-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-btn {
+    background: #212124;
+    border: 1px solid #2d2d31;
+    color: #e0e0e0;
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.option-btn:hover {
+    background: #2a2a2e;
+    border-color: #e50914;
+    color: #fff;
+    transform: translateX(4px);
+}
+
+/* Sonuç Kartı */
+.result-badge {
+    color: #e50914;
+    font-weight: 800;
+    font-size: 0.85rem;
+}
+
+.movie-title {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.movie-tags {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.tag {
+    background: #262629;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    color: #ccc;
+}
+
+.movie-description {
+    color: #a3a3a3;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.action-buttons {
+    width: 100%;
+}

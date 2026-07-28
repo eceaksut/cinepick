@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEPICK - Film Bul</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-layout">
+    <main class="main-content">
+
+        <!-- 1. KARŞILAMA / HERO EKRANI -->
+        <div id="start-screen" class="bento-card">
+            <div class="brand-header">
+                <h2>CINE<span>PICK</span></h2>
+            </div>
+            <div class="top-banner">
+                <span class="badge">QUICKFINDER</span>
+                <h1>Ruh Haline Göre Film Keşfet -></h1>
+            </div>
+            <p class="hero-desc">
+                Kataloglar arasında kaybolmadan tam olarak o an aradığın hissi bulalım. Birkaç hızlı soruyla moduna, temposuna ve atmosferine en uyumlu filmi eşleştirelim.
+            </p>
+            <button onclick="startQuiz()" class="btn btn-primary">⚡ Testi Başlat ve Film Bul</button>
+        </div>
+
+        <!-- 2. QUIZ KART -->
+        <div id="quiz-card" class="bento-card hidden">
+            <div class="card-header">
+                <span id="question-number" class="step-tag">SORU 1 / 6</span>
+                <div class="progress-bar"><div id="progress" class="progress-fill"></div></div>
+            </div>
+
+            <h2 id="question-text" class="question-title">Soru yükleniyor...</h2>
+
+            <div id="options-container" class="options-list"></div>
+        </div>
+
+        <!-- 3. SONUÇ KART -->
+        <div id="result-card" class="bento-card hidden">
+            <div class="result-header">
+                <span class="result-badge">✨ SİZİN İÇİN EŞLEŞEN FİLM</span>
+            </div>
+
+            <h2 id="recommended-movie" class="movie-title">Film Adı</h2>
+
+            <div class="movie-tags">
+                <span id="movie-genre" class="tag genre-tag">Tür</span>
+                <span id="movie-era" class="tag era-tag">Dönem</span>
+            </div>
+
+            <p id="movie-desc" class="movie-description">Film açıklaması...</p>
+
+            <div class="action-buttons">
+                <button onclick="getAlternativeMovie()" class="btn btn-secondary">🔄 Bu Modda Başka Film Öner</button>
+                <button onclick="restartQuiz()" class="btn btn-primary">⚡ Testi Baştan Çöz</button>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
